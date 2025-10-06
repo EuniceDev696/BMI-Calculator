@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="all">
+        <div class="in">
+        <h2> BMI CALCULATOR</h2>
+        <form action="">
+        <div>
+        <label for=""><h4>Patient's Name</h4></label>
+        <input type="text" id="Pname">
+        </div>
+        <div>
+        <label for=""><h4>Weight</h4></label>
+        <input type="number" id="weight" placeholder="Enter your weight">
+        </div>
+         <div>
+            <label for=""><h4>Height</h4></label>
+            <input type="number" id="height" placeholder=" Enter your height">
+        </div>
+        </form>
+        <br>
+        <button onclick="calculateBmi()"> Check Result</button>
+        </div>
+        <div class="show">
+             <div class="show1" id="result">
+        </div>
+        </div>
+    </div>
+    
+       
+        <script src="./script.js"></script>
+</body>
+</html>
